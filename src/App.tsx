@@ -68,7 +68,7 @@ const INITIAL_RATES = {
 const REQUIRED_FIELDS: Field[] = ["date", "recipient", "address", "box", "shippingFee", "workFee"];
 
 const UNLOCK_CODE = "3PL2701PRO3284";
-const KAKAO_CHANNEL_URL = "https://open.kakao.com";
+const KAKAO_CHANNEL_URL = "https://open.kakao.com/o/sxoAMI2i";
 
 function normalize(value: unknown) {
   return String(value ?? "").trim().replace(/\s+/g, "").toLowerCase();
