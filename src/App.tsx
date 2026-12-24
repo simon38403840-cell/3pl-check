@@ -4,6 +4,7 @@ import {
   Upload, FileSpreadsheet, Search, Download, AlertTriangle,
   CheckCircle2, CircleHelp, Settings2, Package, Lock, Unlock
 } from "lucide-react";
+import { Analytics } from "@vercel/analytics/react";
 
 type Field =
   | "invoice" | "date" | "recipient" | "address" | "zip"
@@ -668,6 +669,7 @@ export default function App() {
           3PL Audit MVP · 파일은 현재 브라우저에서 처리됩니다.
         </footer>
       </div>
+      <Analytics />
     </main>
   );
 }
